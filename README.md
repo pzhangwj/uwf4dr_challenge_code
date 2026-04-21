@@ -57,47 +57,6 @@ P. Zhang et al., MICCAI 2024
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## Main components
-
-### `datasets/dataset.py`
-Unified dataset class for the three challenge tasks:
-- Task 1: image quality
-- Task 2: referable DR
-- Task 3: DME
-
-The training task is selected with the `--task` argument.
-
-### `train.py`
-Main training script with:
-- timm backbones
-- fold-based train / validation / test split
-- TensorBoard logging
-- checkpointing on validation metrics
-
-### `evaluate.py`
-Standalone evaluation script for a saved checkpoint.
-
-### `pseudo_labeling.py`
-Pseudo-label generation script for external datasets such as **DeepDRiD**.
-
-### `test_files/`
-Evaluation utilities:
-- metrics
-- confusion matrix
-- ROC / PR curves
-- complete test reports
-
-### `notebooks/`
-Helper notebooks to:
-- prepare fold-based CSV files
-- generate pseudo-labeling CSVs
-- inspect external datasets
-
----
-
 ## Installation
 
 Create a virtual environment and install dependencies:
