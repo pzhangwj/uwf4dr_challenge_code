@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Training outputs
+output/
+eval_output/
+runs/
+tensorboard/
+events.out.tfevents.*
+
+# Model checkpoints / large artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Local data
+data/
+csv/pseudo_labeling/
+
+# Deprecated / experimental files
+deprecated_files/
+
+# Cache folders
+.cache/
+.pytest_cache/
+.mypy_cache/
